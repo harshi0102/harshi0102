@@ -9,8 +9,6 @@ I am an accomplished Full-Stack software engineer, entrepreneur, and branding sp
 * 🌍  I'm based in Delhi,India
 * 🖥️  See my portfolio at [My Portfolio](https://portfolio.jobsnow.cc/)
 * ✉️  You can contact me at [harshika0102@gmail.com](mailto:harshika0102@gmail.com)
-* 🚀  I'm currently working on [Microverse React -Redux and Ruby on Rails Projects](http://github.com/harshi0102/space-hub)
-* 🧠  I'm learning Ruby on Rails and Python
 * 🤝  I'm open to collaborating on Interesting Projects
 
 <a href="https://www.github.com/harshi0102" target="_blank" rel="noreferrer"><img
